@@ -20,3 +20,5 @@ Initial selection: candidate 1. GNU date verified 29 February 2028 is Tuesday. I
 Revision after re-reading all scores: replace "who has" with "with" to remove three characters without weakening the museum reveal; criterion 5 improves to 5/5.
 
 Final entry (117 code points): Tuesday 29 February 2028: Earth's free trial expires. The dinosaur with the admin password is on display in a museum.
+
+V2 improves criterion 3 by explicitly naming the leap day as the free trial, tying 29 February to its failed renewal while preserving the dinosaur with the admin password in a museum as the obstacle.
